@@ -1,0 +1,52 @@
+# RESUME
+
+**Name:** Sushil Agrawal  
+**Email:** sushil.agrawal@example.com  
+**Phone:** 9252587330  
+**Location:** Jaipur, Rajasthan, India
+
+## PROFESSIONAL SUMMARY
+A dedicated Software Developer with 5 years of experience in Python programming, data analysis, web development and database management. Skilled in developing applications, solving technical problems and working with cross-functional teams.
+
+## EDUCATION
+- MCA – Rajasthan University, Jaipur (2019)
+- BCA – University of Rajasthan (2017)
+
+## WORK EXPERIENCE
+
+**Senior Software Developer – ABC Technologies, Jaipur**  
+January 2022 – Present
+- Developed web applications using Python and Django.
+- Managed PostgreSQL databases.
+- Implemented REST APIs and automated business workflows.
+- Analysed data and prepared performance reports.
+
+**Junior Python Developer – XYZ Solutions, Jaipur**  
+July 2019 – December 2021
+- Developed Python scripts for data processing.
+- Worked on software testing and debugging.
+- Created reports using Pandas and Excel.
+
+## TECHNICAL SKILLS
+- Programming: Python, SQL, JavaScript
+- Frameworks: Django, Flask
+- Database: PostgreSQL, MySQL
+- Data Analysis: Pandas, NumPy
+- AI/ML: Machine Learning, Natural Language Processing
+
+## PROJECTS
+1. Employee Management System
+2. Online Examination Portal
+3. Automated Document Processing System
+
+## CERTIFICATIONS
+- Python Programming
+- Data Analytics
+- Machine Learning Fundamentals
+
+## LANGUAGES
+- Hindi
+- English
+
+## DECLARATION
+I hereby declare that the information provided above is true and correct to the best of my knowledge.
